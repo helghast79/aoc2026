@@ -1,0 +1,11 @@
+{
+  "name": "aoc2026",
+  "version": "1.0.0",
+  "description": "Advent of Code 2026 solutions",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node run.js",
+    "solve": "node run.js"
+  }
+}
