@@ -1,6 +1,6 @@
 const fs = require("fs")
 const objs = {}
-fs.readFileSync("./input2.txt", "utf-8").split(/\r?\n/).map(line => {
+fs.readFileSync("./input1.txt", "utf-8").split(/\r?\n/).map(line => {
     if(objs[line]){
         objs[line]+=1
     }else{
